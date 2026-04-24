@@ -1,0 +1,5 @@
+venv/
+__pyracache__/
+*.pyc
+db.sqlite3
+.env
